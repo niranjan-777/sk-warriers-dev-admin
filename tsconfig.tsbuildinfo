@@ -1,0 +1,1 @@
+{"root":["./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/admin/adminpreview3d.tsx","./src/admin/brandingtab.tsx","./src/admin/devadminpage.tsx","./src/audio/audioengine.ts","./src/game/fighter3d.tsx","./src/game/fighterrig.ts","./src/game/humanoidanimator.ts","./src/game/textures.ts","./src/game/vfx.tsx","./src/game/weapons.ts"],"version":"5.9.3"}
